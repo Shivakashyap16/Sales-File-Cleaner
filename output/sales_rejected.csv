@@ -1,0 +1,3 @@
+order_id,date,product,price,quantity,reason
+114,2026-12-05,Headphones,,2,Invalid or missing price
+115,2026-12-05,Monitor,abc,1,Invalid or missing price

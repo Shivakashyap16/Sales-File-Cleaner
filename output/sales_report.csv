@@ -1,0 +1,11 @@
+report_type,item,total_sales,alert
+Product,laptop,1800.0,
+Product,monitor,1050.0,
+Product,keyboard,900.0,
+Product,mouse,750.0,
+Product,headphones,400.0,
+Daily,2026-12-01,1000.0,
+Daily,2026-12-02,800.0,
+Daily,2026-12-03,2300.0,HIGH SALES SPIKE
+Daily,2026-12-04,500.0,
+Daily,2026-12-05,300.0,
