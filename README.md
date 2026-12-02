@@ -1,6 +1,6 @@
-# Daily-Sales-File-Cleaner 📊
+# Sales-File-Cleaner 📊
 
-Welcome to the *Daily Sales File Cleaner* project! This is a Python-based data processing project designed to clean, validate, and analyse daily sales data stored in CSV files. It follows the **Bronze, Silver, and Gold architecture** to process raw sales records, separate invalid data, generate sales reports, and store cleaned data in an SQLite database.
+Welcome to the *Sales File Cleaner* project! This is a Python-based data processing project designed to clean, validate, and analyse daily sales data stored in CSV files. It follows the **Bronze, Silver, and Gold architecture** to process raw sales records, separate invalid data, generate sales reports, and store cleaned data in an SQLite database.
 
 The project also performs product-wise and daily revenue analysis and identifies unusual sales spikes.
 
